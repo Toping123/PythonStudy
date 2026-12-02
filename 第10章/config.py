@@ -16,3 +16,7 @@ separators = ["\n\n", "\n", ".", "!", "?", " ", "? ", "! "]
 max_not_split_char_number = 1000
 # 搜索到匹配的数量
 similarity_threshold = 2
+
+# 嵌入向量模型
+embedding_model_name = "text-embedding-v4"
+chat_model_name = "qwen4-max"

@@ -3,7 +3,6 @@ from langchain_community.embeddings import DashScopeEmbeddings
 
 import config
 
-
 class VectoryStoreService(object):
     def __init__(self, embedding):
         """
@@ -23,7 +22,7 @@ class VectoryStoreService(object):
 
 
 if __name__ == '__main__':
-    retriever = VectoryStoreService(DashScopeEmbeddings(model="text-embedding-v4")).get_retriever()
+    retriever = VectoryStoreService(DashScopeEmbeddings(model=config.embedding_model_name)).get_retriever()
     res = retriever.invoke("我的体重135斤，尺码推荐")
     for item in res:
         print(f"{item}\n")

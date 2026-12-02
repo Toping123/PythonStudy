@@ -14,3 +14,5 @@ separators = ["\n\n", "\n", ".", "!", "?", " ", "? ", "! "]
 
 # 最大免截取的字符串数量
 max_not_split_char_number = 1000
+# 搜索到匹配的数量
+similarity_threshold = 2

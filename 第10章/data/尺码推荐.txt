@@ -1,0 +1,125 @@
+身高：155-165cm。 体重：75-95 斤，建议尺码S。
+身高：160-170cm。 体重：90-115斤，建议尺码M。
+身高：165-175cm。 体重：115-135斤，建议尺码L。
+身高：170-178cm。 体重：130-150斤，建议尺码XL。
+
+--------- beginning of kernel
+--------- beginning of system
+--------- beginning of main
+2026-11-26 10:58:10.946  7821-7961  RobotControlManager     com.pudutech.business.call           I  executeIntroduce
+2026-11-26 10:58:10.947  7821-7961  RobotControlManager     com.pudutech.business.call           D  performGesture,gestureControlName:GREET_INTRO
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  getMotionControlState: null
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:RL_AMP_WALKING_CONTROLLER,retryTimes:3
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:RL_AMP_WALKING_CONTROLLER
+2026-11-26 10:58:11.925  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onResult: code:1,result:Motion control command executed successfully
+
+身高：175-182cm。 体重：145-165斤，建议尺码2XL。
+身高：178-185cm。 体重：160-180斤，建议尺码3XL。
+身高：180-190cm。 体重：180-210斤，建议尺码4XL。
+身高：190cm+。 体重：210斤+，建议尺码5XL。
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:LOCO_MANIPULATION_CONTROLLER,retryTimes:3
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=2
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=3
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  performGesture failed: switch to gesture mode unsuccessful
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  executeIntroduce failed: gestureControl unsuccessful
+--------- beginning of kernel
+--------- beginning of system
+--------- beginning of main
+2026-11-26 10:58:10.946  7821-7961  RobotControlManager     com.pudutech.business.call           I  executeIntroduce
+2026-11-26 10:58:10.947  7821-7961  RobotControlManager     com.pudutech.business.call           D  performGesture,gestureControlName:GREET_INTRO
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  getMotionControlState: null
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:RL_AMP_WALKING_CONTROLLER,retryTimes:3
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:RL_AMP_WALKING_CONTROLLER
+2026-11-26 10:58:11.925  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onResult: code:1,result:Motion control command executed successfully
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:LOCO_MANIPULATION_CONTROLLER,retryTimes:3
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=2
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=3
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  performGesture failed: switch to gesture mode unsuccessful
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  executeIntroduce failed: gestureControl unsuccessful
+--------- beginning of kernel
+--------- beginning of system
+--------- beginning of main
+2026-11-26 10:58:10.946  7821-7961  RobotControlManager     com.pudutech.business.call           I  executeIntroduce
+2026-11-26 10:58:10.947  7821-7961  RobotControlManager     com.pudutech.business.call           D  performGesture,gestureControlName:GREET_INTRO
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  getMotionControlState: null
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:RL_AMP_WALKING_CONTROLLER,retryTimes:3
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:RL_AMP_WALKING_CONTROLLER
+2026-11-26 10:58:11.925  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onResult: code:1,result:Motion control command executed successfully
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:LOCO_MANIPULATION_CONTROLLER,retryTimes:3
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=2
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=3
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  performGesture failed: switch to gesture mode unsuccessful
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  executeIntroduce failed: gestureControl unsuccessful
+--------- beginning of kernel
+--------- beginning of system
+--------- beginning of main
+2026-11-26 10:58:10.946  7821-7961  RobotControlManager     com.pudutech.business.call           I  executeIntroduce
+2026-11-26 10:58:10.947  7821-7961  RobotControlManager     com.pudutech.business.call           D  performGesture,gestureControlName:GREET_INTRO
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  getMotionControlState: null
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:RL_AMP_WALKING_CONTROLLER,retryTimes:3
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:RL_AMP_WALKING_CONTROLLER
+2026-11-26 10:58:11.925  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onResult: code:1,result:Motion control command executed successfully
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:LOCO_MANIPULATION_CONTROLLER,retryTimes:3
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=2
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=3
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  performGesture failed: switch to gesture mode unsuccessful
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  executeIntroduce failed: gestureControl unsuccessful
+--------- beginning of kernel
+--------- beginning of system
+--------- beginning of main
+2026-11-26 10:58:10.946  7821-7961  RobotControlManager     com.pudutech.business.call           I  executeIntroduce
+2026-11-26 10:58:10.947  7821-7961  RobotControlManager     com.pudutech.business.call           D  performGesture,gestureControlName:GREET_INTRO
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  getMotionControlState: null
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:RL_AMP_WALKING_CONTROLLER,retryTimes:3
+2026-11-26 10:58:10.949  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:RL_AMP_WALKING_CONTROLLER
+2026-11-26 10:58:11.925  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onResult: code:1,result:Motion control command executed successfully
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControlAutoRetry,motionControlName:LOCO_MANIPULATION_CONTROLLER,retryTimes:3
+2026-11-26 10:58:11.926  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:17.272  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot prepare target controller: dual_arm_waist_controller
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=2
+2026-11-26 10:58:18.273  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:27.586  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           I  motionControlAutoRetry,controller=LOCO_MANIPULATION_CONTROLLER, attempt=3
+2026-11-26 10:58:28.587  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,motionControlName:LOCO_MANIPULATION_CONTROLLER
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl,onStatusUpdate: status:-120,result:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.585  7821-7961  RobotControlManager     com.pudutech.business.call           D  motionControl onError: errorCode:-120,message:Cannot query actual manipulation source ownership
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  performGesture failed: switch to gesture mode unsuccessful
+2026-11-26 10:58:38.586  7821-7961  RobotControlManager     com.pudutech.business.call           W  executeIntroduce failed: gestureControl unsuccessful

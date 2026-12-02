@@ -81,8 +81,9 @@ class KnowledgeBaseService(object):
         """
         md5_hex = get_str_md5(data)
         if check_md5(md5_hex):
-            print("跳过，内容已存在知识库中")
-            return False
+            message = "跳过，内容已存在知识库中"
+            print(message)
+            return Result(False, message)
 
         if len(data) > config.max_not_split_char_number:
             knowledge_chunks = self.spliter.split_text(data)
@@ -101,10 +102,17 @@ class KnowledgeBaseService(object):
         )
 
         save_md5(md5_hex)
-        print("内容已经成功载入向量库")
-        return True
+        message = "内容已经成功载入向量库"
+        print(message)
+        return Result(True, message)
+
+
+class Result(object):
+    def __init__(self, success: bool, message: str):
+        self.success = success
+        self.message = message
 
 
 if __name__ == '__main__':
-   service = KnowledgeBaseService()
-   service.upload_by_str("Toping","testfile")
+    service = KnowledgeBaseService()
+    service.upload_by_str("Toping", "testfile")

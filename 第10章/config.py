@@ -20,3 +20,6 @@ similarity_threshold = 2
 # 嵌入向量模型
 embedding_model_name = "text-embedding-v4"
 chat_model_name = "qwen4-max"
+
+# 聊天历史
+chat_history = "./data/chat_history"

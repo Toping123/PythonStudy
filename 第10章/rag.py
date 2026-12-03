@@ -78,10 +78,5 @@ class RagService(object):
 
 
 if __name__ == '__main__':
-    session_config = {
-        "configurable": {
-            "session_id": "user_001"
-        }
-    }
-    res = RagService().chain.invoke({"input": "瘦到125斤呢"}, session_config)
+    res = RagService().chain.invoke({"input": "瘦到125斤呢"}, config.session_config)
     print(res)

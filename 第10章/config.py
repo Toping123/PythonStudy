@@ -1,5 +1,3 @@
-from gitdb.fun import chunk_size
-
 md5_path = "./data/md5.txt"
 
 # Chroma 集合名
@@ -23,3 +21,9 @@ chat_model_name = "qwen4-max"
 
 # 聊天历史
 chat_history = "./data/chat_history"
+
+session_config = {
+    "configurable": {
+        "session_id": "user_001"
+    }
+}

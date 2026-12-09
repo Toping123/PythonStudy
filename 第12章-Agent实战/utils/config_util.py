@@ -1,6 +1,6 @@
 import yaml
 
-from path_util import get_abs_path
+from file_util import get_abs_path
 
 
 def load_config(config_path: str, encoding="utf-8"):

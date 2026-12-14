@@ -2,10 +2,8 @@ import logging
 import os
 from datetime import datetime
 
-from path_util import get_abs_path
-
 # 日志保存的根目录
-LOG_ROOT = get_abs_path("logs")
+LOG_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "logs"))
 
 # 确保日志目录存在
 os.makedirs(LOG_ROOT, exist_ok=True)
